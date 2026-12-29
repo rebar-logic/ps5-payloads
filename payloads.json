@@ -1,0 +1,85 @@
+{
+  "name": "Caique PS5 Payloads",
+  "payloads": [
+    {
+      "id": "kstuff-ng-p2k",
+      "name": "Kstuff-NG p2k",
+      "version": "1.06.2",
+      "author": "Pharaoh2k",
+      "category": "Kernel",
+      "filename": "kstuff-ng-p2k-1.06.2.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
+      "description": "Patch de kernel FPKG/FSELF unificado 1.00-14.42 (ASLR off, rest mode, zero log). Carregar PRIMEIRO no Autoload."
+    },
+    {
+      "id": "shadowmountplus",
+      "name": "ShadowMount+",
+      "version": "1.7beta2",
+      "author": "drakmor",
+      "category": "Mount",
+      "filename": "shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta2/shadowmountplus.elf",
+      "description": "Automount de backups/dumps de jogos. Carregar DEPOIS do kstuff (delay de 5s no Autoload). Beta 1.7 (exigido pelo RecompStore 4.0)."
+    },
+    {
+      "id": "hypermount",
+      "name": "HyperMount",
+      "version": "0.1.0",
+      "author": "Elnino-devs",
+      "category": "Mount",
+      "filename": "HyperMount.elf",
+      "url": "https://github.com/Elnino-devs/HyperMount-Release/releases/download/v0.1.0/HyperMount.elf",
+      "description": "Gerenciador de montagem de jogos (pastas, imagens exFAT/ffpfsc, USB e SMB/NAS pela rede). Alternativa ao ShadowMount."
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "version": "2.4.3b",
+      "author": "HSgod",
+      "category": "Tools",
+      "filename": "ViceTuner_v2.4.3b.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
+      "description": "FPS unlocker / tuner (GTA VI, frame gen, VRR, ultrawide). Corrigido para FPKG em FW 14.xx."
+    },
+    {
+      "id": "download-manager",
+      "name": "Download Manager",
+      "version": "latest",
+      "author": "jpemendonca",
+      "category": "Tools",
+      "filename": "PS5-Download-Manager.elf",
+      "url": "https://github.com/jpemendonca/PS5-Download-Manager/releases/latest/download/PS5-Download-Manager.elf",
+      "description": "Gerenciador de download de pacotes no console (pt-BR nativo)."
+    },
+    {
+      "id": "recompstore",
+      "name": "RecompStore",
+      "version": "4.0",
+      "author": "elripalda",
+      "category": "Store",
+      "filename": "RecompStore-Installer.elf",
+      "url": "https://github.com/elripalda/RecompStore/releases/latest/download/RecompStore-Installer.elf",
+      "description": "Instalador da loja RecompStore (depois se atualiza sozinho). Requer ShadowMount+ 1.7b5+."
+    },
+    {
+      "id": "ps5-smbd",
+      "name": "PS5 SMB Server",
+      "version": "latest",
+      "author": "Marice",
+      "category": "Network",
+      "filename": "ps5-smbd.elf",
+      "url": "https://github.com/Marice/ps5-smbd/releases/latest/download/ps5-smbd.elf",
+      "description": "Expoe /data e /mnt do PS5 como compartilhamento SMB de rede (transferir do PC/celular sem pendrive)."
+    },
+    {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "version": "1.50",
+      "author": "ItsJokerZz",
+      "category": "System & Jailbreak",
+      "filename": "nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/latest/download/nexHEN-PS5.elf",
+      "description": "Homebrew Enabler (toolbox, plugins, cheats, overlay). ATENCAO: exige kernel exploit - sem KEX publico no 14.10, provavelmente NAO funciona nesse firmware."
+    }
+  ]
+}
