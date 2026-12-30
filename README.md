@@ -45,6 +45,7 @@ Cada payload tem ícone próprio (avatar do dev no GitHub) e descrição do que 
 - **unrar** `1.4.0` — Extrai `.rar` no console.
 - **aria2** `1.37.0-3` — Gerenciador/acelerador de download multi-conexão.
 - **CheatRunner** `0.18.2` — Cheats/trainers. Não vem com cheats: baixe pela página Sources do app.
+- **MAP (GTA VI Mod Menu)** `1.0.5-14.42-v2` — Mod menu de GTA VI (build 14.42, v2). Repo arquivado, sem updates futuros.
 
 ### Backup
 - **PS5Save** `v4` — Backup e gerenciamento dos saves.

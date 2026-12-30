@@ -209,6 +209,17 @@
       "url": "https://github.com/heni0xyz/PS5Save/releases/download/v4/backup.elf",
       "icon": "https://github.com/heni0xyz.png",
       "description": "Backup e gerenciamento dos saves dos jogos."
+    },
+    {
+      "id": "map-gtavi",
+      "name": "MAP (GTA VI Mod Menu)",
+      "version": "1.0.5-14.42-v2",
+      "author": "re4re43",
+      "category": "Tools",
+      "filename": "map_1442_v2.elf",
+      "url": "https://github.com/re4re43/map/releases/download/105/map_1442_v2.elf",
+      "icon": "https://github.com/re4re43.png",
+      "description": "Mod menu de GTA VI (build 14.42, v2 com suporte a Pro e compat. com outras versoes do jogo). Repo arquivado - sem updates futuros."
     }
   ]
 }
