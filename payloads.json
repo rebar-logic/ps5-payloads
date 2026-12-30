@@ -80,6 +80,16 @@
       "filename": "nexHEN-PS5.elf",
       "url": "https://github.com/ItsJokerZz/nexHEN/releases/latest/download/nexHEN-PS5.elf",
       "description": "Homebrew Enabler (toolbox, plugins, cheats, overlay). ATENCAO: exige kernel exploit - sem KEX publico no 14.10, provavelmente NAO funciona nesse firmware."
+    },
+    {
+      "id": "bfpilot",
+      "name": "BFpilot",
+      "version": "0.4.1",
+      "author": "ItsBlurf",
+      "category": "Tools",
+      "filename": "bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/latest/download/bfpilot.elf",
+      "description": "Gerenciador de arquivos no navegador (http://IP-do-PS5:5905) com editor de texto inline (txt, ini, cfg, json...). Abre pelo console ou pelo Safari/iOS na mesma rede."
     }
   ]
 }
