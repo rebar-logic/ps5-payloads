@@ -9,6 +9,7 @@
       "category": "Kernel",
       "filename": "kstuff-ng-p2k-1.06.2.elf",
       "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
+      "icon": "https://github.com/Pharaoh2k.png",
       "description": "Patch de kernel FPKG/FSELF unificado 1.00-14.42 (ASLR off, rest mode, zero log). Carregar PRIMEIRO no Autoload."
     },
     {
@@ -19,6 +20,7 @@
       "category": "Mount",
       "filename": "shadowmountplus.elf",
       "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta2/shadowmountplus.elf",
+      "icon": "https://github.com/drakmor.png",
       "description": "Automount de backups/dumps de jogos. Carregar DEPOIS do kstuff (delay de 5s no Autoload). Beta 1.7 (exigido pelo RecompStore 4.0)."
     },
     {
@@ -29,6 +31,7 @@
       "category": "Mount",
       "filename": "HyperMount.elf",
       "url": "https://github.com/Elnino-devs/HyperMount-Release/releases/download/v0.1.0/HyperMount.elf",
+      "icon": "https://github.com/Elnino-devs.png",
       "description": "Gerenciador de montagem de jogos (pastas, imagens exFAT/ffpfsc, USB e SMB/NAS pela rede). Alternativa ao ShadowMount."
     },
     {
@@ -39,6 +42,7 @@
       "category": "Tools",
       "filename": "ViceTuner_v2.4.3b.elf",
       "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
+      "icon": "https://github.com/HSgod.png",
       "description": "FPS unlocker / tuner (GTA VI, frame gen, VRR, ultrawide). Corrigido para FPKG em FW 14.xx."
     },
     {
@@ -49,6 +53,7 @@
       "category": "Tools",
       "filename": "PS5-Download-Manager.elf",
       "url": "https://github.com/jpemendonca/PS5-Download-Manager/releases/latest/download/PS5-Download-Manager.elf",
+      "icon": "https://github.com/jpemendonca.png",
       "description": "Gerenciador de download de pacotes no console (pt-BR nativo)."
     },
     {
@@ -59,6 +64,7 @@
       "category": "Store",
       "filename": "RecompStore-Installer.elf",
       "url": "https://github.com/elripalda/RecompStore/releases/latest/download/RecompStore-Installer.elf",
+      "icon": "https://github.com/elripalda.png",
       "description": "Instalador da loja RecompStore (depois se atualiza sozinho). Requer ShadowMount+ 1.7b5+."
     },
     {
@@ -69,6 +75,7 @@
       "category": "Network",
       "filename": "ps5-smbd.elf",
       "url": "https://github.com/Marice/ps5-smbd/releases/latest/download/ps5-smbd.elf",
+      "icon": "https://github.com/Marice.png",
       "description": "Expoe /data e /mnt do PS5 como compartilhamento SMB de rede (transferir do PC/celular sem pendrive)."
     },
     {
@@ -79,17 +86,129 @@
       "category": "System & Jailbreak",
       "filename": "nexHEN-PS5.elf",
       "url": "https://github.com/ItsJokerZz/nexHEN/releases/latest/download/nexHEN-PS5.elf",
-      "description": "Homebrew Enabler (toolbox, plugins, cheats, overlay). ATENCAO: exige kernel exploit - sem KEX publico no 14.10, provavelmente NAO funciona nesse firmware."
+      "icon": "https://github.com/ItsJokerZz.png",
+      "description": "Homebrew Enabler (toolbox, plugins, cheats, overlay). ATENCAO: exige kernel exploit - pode nao funcionar no 14.10."
     },
     {
       "id": "bfpilot",
       "name": "BFpilot",
-      "version": "0.4.1",
+      "version": "0.5.2",
       "author": "ItsBlurf",
       "category": "Tools",
       "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/latest/download/bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.2/bfpilot.elf",
+      "icon": "https://github.com/ItsBlurf.png",
       "description": "Gerenciador de arquivos no navegador (http://IP-do-PS5:5905) com editor de texto inline (txt, ini, cfg, json...). Abre pelo console ou pelo Safari/iOS na mesma rede."
+    },
+    {
+      "id": "nanodns",
+      "name": "nanoDNS",
+      "version": "0.4a",
+      "author": "drakmor",
+      "category": "Network",
+      "filename": "nanodns.elf",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "icon": "https://github.com/drakmor.png",
+      "description": "Servidor DNS no console que bloqueia dominios da PSN e de atualizacao (protege o 14.10 de update) e pode redirecionar qualquer dominio."
+    },
+    {
+      "id": "ps5-date-time-sync",
+      "name": "Date/Time Sync",
+      "version": "1.1.0",
+      "author": "kerrdec97",
+      "category": "Tools",
+      "filename": "ps5-date-time-sync.elf",
+      "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
+      "icon": "https://github.com/kerrdec97.png",
+      "description": "Sincroniza o relogio do PS5 via NTP (sem PSN o relogio desregula; data certa evita problema em trofeus e saves)."
+    },
+    {
+      "id": "keepawake",
+      "name": "KeepAwake",
+      "version": "1.5.0",
+      "author": "mortyzip",
+      "category": "Tools",
+      "filename": "keepawake_ps5_v1.5.0.elf",
+      "url": "https://github.com/mortyzip/KeepAwake/releases/download/v1.5.0/keepawake_ps5_v1.5.0.elf",
+      "icon": "https://github.com/mortyzip.png",
+      "description": "Impede o console de entrar em repouso (util durante downloads e instalacoes longas)."
+    },
+    {
+      "id": "disk-space-analyzer",
+      "name": "Disk Space Analyzer",
+      "version": "1.6.2",
+      "author": "igorwojda",
+      "category": "Tools",
+      "filename": "disk-space-analyzer.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
+      "icon": "https://github.com/igorwojda.png",
+      "description": "Analisa o uso de armazenamento do SSD e mostra o que esta ocupando espaco."
+    },
+    {
+      "id": "cooling-system-center",
+      "name": "Cooling & System Center Pro",
+      "version": "2.17.7",
+      "author": "strongt1me",
+      "category": "Tools",
+      "filename": "PS5_Cooling_System_Center.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf",
+      "icon": "https://github.com/strongt1me.png",
+      "description": "Controle de ventoinha, temperatura e informacoes de sistema do PS5."
+    },
+    {
+      "id": "hearbridge",
+      "name": "HearBridge",
+      "version": "1.5.3",
+      "author": "X-F1REBALL-X",
+      "category": "Tools",
+      "filename": "HearBridge.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.3/HearBridge-1.5.3.elf",
+      "icon": "https://github.com/X-F1REBALL-X.png",
+      "description": "Ponte de audio Bluetooth A2DP (usar fone/caixa Bluetooth no PS5, que nativamente nao suporta)."
+    },
+    {
+      "id": "unrar-ps5",
+      "name": "unrar",
+      "version": "1.4.0",
+      "author": "bizkut",
+      "category": "Tools",
+      "filename": "unrar_ps5.elf",
+      "url": "https://github.com/bizkut/unrar-ps5/releases/download/v1.4.0/unrar_ps5.elf",
+      "icon": "https://github.com/bizkut.png",
+      "description": "Extrai arquivos RAR direto no console (backups costumam vir em .rar)."
+    },
+    {
+      "id": "ps5-aria2",
+      "name": "aria2",
+      "version": "1.37.0-3",
+      "author": "owendswang",
+      "category": "Tools",
+      "filename": "aria2.elf",
+      "url": "https://github.com/owendswang/ps5-aria2/releases/download/v1.37.0-3/aria2-v1.37.0-3.elf",
+      "icon": "https://github.com/owendswang.png",
+      "description": "Gerenciador/acelerador de download (multi-conexao) rodando no proprio PS5."
+    },
+    {
+      "id": "cheatrunner",
+      "name": "CheatRunner",
+      "version": "0.18.2",
+      "author": "notmaj0r",
+      "category": "Tools",
+      "filename": "CheatRunner.elf",
+      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
+      "icon": "https://github.com/notmaj0r.png",
+      "description": "Aplica cheats/trainers em jogos (via kstuff). NAO vem com cheats: baixe pela pagina Sources do app (HEN Cheats Collection, GoldHEN, etc.)."
+    },
+    {
+      "id": "ps5save",
+      "name": "PS5Save",
+      "version": "4",
+      "author": "heni0xyz",
+      "category": "Backup",
+      "filename": "backup.elf",
+      "url": "https://github.com/heni0xyz/PS5Save/releases/download/v4/backup.elf",
+      "icon": "https://github.com/heni0xyz.png",
+      "description": "Backup e gerenciamento dos saves dos jogos."
     }
   ]
 }
